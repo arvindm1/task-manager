@@ -1,0 +1,788 @@
+{
+  "migrationSummary": {
+    "totalTasks": 22,
+    "tasksWithDates": 22,
+    "migrationTimestamp": "2025:12:30T19:39:20",
+    "validationTimestamp": "2025-12-30T19:39:20.544Z"
+  },
+  "scenarioValidation": {
+    "crossTimezoneConsistency": {
+      "name": "Cross-Timezone Consistency",
+      "description": "Validates that dates remain consistent across different timezone contexts",
+      "passed": true,
+      "score": 100,
+      "testsRun": 22,
+      "testsPassed": 22,
+      "issues": []
+    },
+    "datePreservation": {
+      "name": "Date Preservation",
+      "description": "Ensures user-selected dates are preserved through migration",
+      "passed": true,
+      "score": 100,
+      "testsRun": 22,
+      "testsPassed": 22,
+      "issues": []
+    },
+    "userExpectationMatching": {
+      "name": "User Expectation Matching",
+      "description": "Verifies dates match what users would expect to see",
+      "passed": false,
+      "score": 0,
+      "testsRun": 22,
+      "testsPassed": 0,
+      "issues": [
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Europe/London: 2024-12-14 vs 2024-12-15",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Asia/Tokyo: 2024-12-14 vs 2024-12-15",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "info",
+          "category": "time-component",
+          "description": "Date has time component (may affect display consistency)",
+          "recommendation": "Consider normalizing to midnight for date-only fields"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Europe/London: 2024-12-09 vs 2024-12-10",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Asia/Tokyo: 2024-12-09 vs 2024-12-10",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "info",
+          "category": "time-component",
+          "description": "Date has time component (may affect display consistency)",
+          "recommendation": "Consider normalizing to midnight for date-only fields"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Europe/London: 2024-12-13 vs 2024-12-14",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Asia/Tokyo: 2024-12-13 vs 2024-12-14",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "info",
+          "category": "time-component",
+          "description": "Date has time component (may affect display consistency)",
+          "recommendation": "Consider normalizing to midnight for date-only fields"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Europe/London: 2024-12-13 vs 2024-12-14",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Asia/Tokyo: 2024-12-13 vs 2024-12-14",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "info",
+          "category": "time-component",
+          "description": "Date has time component (may affect display consistency)",
+          "recommendation": "Consider normalizing to midnight for date-only fields"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Europe/London: 2024-02-28 vs 2024-02-29",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Asia/Tokyo: 2024-02-28 vs 2024-02-29",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "info",
+          "category": "time-component",
+          "description": "Date has time component (may affect display consistency)",
+          "recommendation": "Consider normalizing to midnight for date-only fields"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Europe/London: 2024-03-09 vs 2024-03-10",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Asia/Tokyo: 2024-03-09 vs 2024-03-10",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "info",
+          "category": "time-component",
+          "description": "Date has time component (may affect display consistency)",
+          "recommendation": "Consider normalizing to midnight for date-only fields"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Europe/London: 2024-11-02 vs 2024-11-03",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Asia/Tokyo: 2024-11-02 vs 2024-11-03",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "info",
+          "category": "time-component",
+          "description": "Date has time component (may affect display consistency)",
+          "recommendation": "Consider normalizing to midnight for date-only fields"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Europe/London: 2023-12-31 vs 2024-01-01",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Asia/Tokyo: 2023-12-31 vs 2024-01-01",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "info",
+          "category": "time-component",
+          "description": "Date has time component (may affect display consistency)",
+          "recommendation": "Consider normalizing to midnight for date-only fields"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Europe/London: 2024-12-30 vs 2024-12-31",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Asia/Tokyo: 2024-12-30 vs 2024-12-31",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "info",
+          "category": "time-component",
+          "description": "Date has time component (may affect display consistency)",
+          "recommendation": "Consider normalizing to midnight for date-only fields"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Europe/London: 2024-12-14 vs 2024-12-15",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Asia/Tokyo: 2024-12-14 vs 2024-12-15",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "info",
+          "category": "time-component",
+          "description": "Date has time component (may affect display consistency)",
+          "recommendation": "Consider normalizing to midnight for date-only fields"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Europe/London: 2024-12-14 vs 2024-12-15",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Asia/Tokyo: 2024-12-14 vs 2024-12-15",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "info",
+          "category": "time-component",
+          "description": "Date has time component (may affect display consistency)",
+          "recommendation": "Consider normalizing to midnight for date-only fields"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Europe/London: 2023-06-14 vs 2023-06-15",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Asia/Tokyo: 2023-06-14 vs 2023-06-15",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "info",
+          "category": "time-component",
+          "description": "Date has time component (may affect display consistency)",
+          "recommendation": "Consider normalizing to midnight for date-only fields"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Europe/London: 2026-01-28 vs 2026-01-29",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Asia/Tokyo: 2026-01-28 vs 2026-01-29",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "info",
+          "category": "time-component",
+          "description": "Date has time component (may affect display consistency)",
+          "recommendation": "Consider normalizing to midnight for date-only fields"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Europe/London: 2025-12-09 vs 2025-12-10",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Asia/Tokyo: 2025-12-09 vs 2025-12-10",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "info",
+          "category": "time-component",
+          "description": "Date has time component (may affect display consistency)",
+          "recommendation": "Consider normalizing to midnight for date-only fields"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Europe/London: 2025-12-03 vs 2025-12-04",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Asia/Tokyo: 2025-12-03 vs 2025-12-04",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "info",
+          "category": "time-component",
+          "description": "Date has time component (may affect display consistency)",
+          "recommendation": "Consider normalizing to midnight for date-only fields"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Europe/London: 2025-12-18 vs 2025-12-19",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Asia/Tokyo: 2025-12-18 vs 2025-12-19",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "info",
+          "category": "time-component",
+          "description": "Date has time component (may affect display consistency)",
+          "recommendation": "Consider normalizing to midnight for date-only fields"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Europe/London: 2025-12-19 vs 2025-12-20",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Asia/Tokyo: 2025-12-19 vs 2025-12-20",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "info",
+          "category": "time-component",
+          "description": "Date has time component (may affect display consistency)",
+          "recommendation": "Consider normalizing to midnight for date-only fields"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Europe/London: 2025-12-01 vs 2025-12-02",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Asia/Tokyo: 2025-12-01 vs 2025-12-02",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "info",
+          "category": "time-component",
+          "description": "Date has time component (may affect display consistency)",
+          "recommendation": "Consider normalizing to midnight for date-only fields"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Europe/London: 2025-12-20 vs 2025-12-21",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Asia/Tokyo: 2025-12-20 vs 2025-12-21",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "info",
+          "category": "time-component",
+          "description": "Date has time component (may affect display consistency)",
+          "recommendation": "Consider normalizing to midnight for date-only fields"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Europe/London: 2025-12-04 vs 2025-12-05",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Asia/Tokyo: 2025-12-04 vs 2025-12-05",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "info",
+          "category": "time-component",
+          "description": "Date has time component (may affect display consistency)",
+          "recommendation": "Consider normalizing to midnight for date-only fields"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Europe/London: 2025-12-12 vs 2025-12-13",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Asia/Tokyo: 2025-12-12 vs 2025-12-13",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "info",
+          "category": "time-component",
+          "description": "Date has time component (may affect display consistency)",
+          "recommendation": "Consider normalizing to midnight for date-only fields"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Europe/London: 2024-12-14 vs 2024-12-15",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "warning",
+          "category": "user-display",
+          "description": "Date displays differently in Asia/Tokyo: 2024-12-14 vs 2024-12-15",
+          "recommendation": "Consider using date-only storage for better consistency"
+        },
+        {
+          "severity": "info",
+          "category": "time-component",
+          "description": "Date has time component (may affect display consistency)",
+          "recommendation": "Consider normalizing to midnight for date-only fields"
+        }
+      ]
+    },
+    "edgeCaseHandling": {
+      "name": "Edge Case Handling",
+      "description": "Tests DST transitions, leap years, and boundary conditions",
+      "passed": true,
+      "score": 100,
+      "testsRun": 22,
+      "testsPassed": 22,
+      "issues": []
+    },
+    "dataIntegrity": {
+      "name": "Data Integrity",
+      "description": "Validates overall data consistency and relationships",
+      "passed": true,
+      "score": 100,
+      "testsRun": 1,
+      "testsPassed": 1,
+      "issues": []
+    }
+  },
+  "overallAssessment": {
+    "passed": false,
+    "score": 80,
+    "criticalIssues": 0,
+    "warnings": 44,
+    "recommendations": [
+      "Review 44 warnings to improve data quality",
+      "Consider re-running migration with improved logic to achieve higher validation score"
+    ]
+  },
+  "detailedReport": {
+    "taskValidations": [
+      {
+        "taskId": "132da973-8608-4bcd-be75-c898fd8d4dd3",
+        "description": "[TEST] Normal task with valid dates",
+        "currentDates": {
+          "startDate": "2024-12-15T00:00:00.000Z",
+          "endDate": "2024-12-20T00:00:00.000Z"
+        },
+        "validationResults": {
+          "dateFormatValid": true,
+          "rangeValid": true,
+          "timezoneConsistent": true,
+          "userExpectationMet": true
+        },
+        "issues": []
+      },
+      {
+        "taskId": "53f32a94-c3b6-4086-b4e5-01f6e5693c9f",
+        "description": "[TEST] Task with only start date",
+        "currentDates": {
+          "startDate": "2024-12-10T00:00:00.000Z"
+        },
+        "validationResults": {
+          "dateFormatValid": true,
+          "rangeValid": true,
+          "timezoneConsistent": true,
+          "userExpectationMet": true
+        },
+        "issues": []
+      },
+      {
+        "taskId": "31a56fc3-7368-4fd6-ac55-dcfbb5753543",
+        "description": "[TEST] Task with timezone shift issue (EST)",
+        "currentDates": {
+          "startDate": "2024-12-14T00:00:00.000Z"
+        },
+        "validationResults": {
+          "dateFormatValid": true,
+          "rangeValid": true,
+          "timezoneConsistent": true,
+          "userExpectationMet": true
+        },
+        "issues": []
+      },
+      {
+        "taskId": "a1d6f9b5-9458-47e7-a71d-ab0134bef8a0",
+        "description": "[TEST] Task with timezone shift issue (PST)",
+        "currentDates": {
+          "startDate": "2024-12-14T00:00:00.000Z"
+        },
+        "validationResults": {
+          "dateFormatValid": true,
+          "rangeValid": true,
+          "timezoneConsistent": true,
+          "userExpectationMet": true
+        },
+        "issues": []
+      },
+      {
+        "taskId": "9faff288-a762-4db2-b7bb-a33f0b844731",
+        "description": "[TEST] Leap year date (Feb 29)",
+        "currentDates": {
+          "startDate": "2024-02-29T00:00:00.000Z"
+        },
+        "validationResults": {
+          "dateFormatValid": true,
+          "rangeValid": true,
+          "timezoneConsistent": true,
+          "userExpectationMet": true
+        },
+        "issues": []
+      },
+      {
+        "taskId": "c2605363-ebd5-4758-8b76-035d51b01304",
+        "description": "[TEST] DST transition date (Spring)",
+        "currentDates": {
+          "startDate": "2024-03-10T00:00:00.000Z"
+        },
+        "validationResults": {
+          "dateFormatValid": true,
+          "rangeValid": true,
+          "timezoneConsistent": true,
+          "userExpectationMet": true
+        },
+        "issues": []
+      },
+      {
+        "taskId": "ac044f0c-b460-491a-998d-9d1458c678ab",
+        "description": "[TEST] DST transition date (Fall)",
+        "currentDates": {
+          "startDate": "2024-11-03T00:00:00.000Z"
+        },
+        "validationResults": {
+          "dateFormatValid": true,
+          "rangeValid": true,
+          "timezoneConsistent": true,
+          "userExpectationMet": true
+        },
+        "issues": []
+      },
+      {
+        "taskId": "7a6f8335-9838-46d7-99b0-b3f14c5be990",
+        "description": "[TEST] Year boundary (New Year)",
+        "currentDates": {
+          "startDate": "2024-01-01T00:00:00.000Z"
+        },
+        "validationResults": {
+          "dateFormatValid": true,
+          "rangeValid": true,
+          "timezoneConsistent": true,
+          "userExpectationMet": true
+        },
+        "issues": []
+      },
+      {
+        "taskId": "a6ed49c2-d932-4d82-b181-26e9d627f3d5",
+        "description": "[TEST] Year boundary (New Year Eve)",
+        "currentDates": {
+          "startDate": "2024-12-31T00:00:00.000Z"
+        },
+        "validationResults": {
+          "dateFormatValid": true,
+          "rangeValid": true,
+          "timezoneConsistent": true,
+          "userExpectationMet": true
+        },
+        "issues": []
+      },
+      {
+        "taskId": "12aa41e1-6aa7-4bba-800e-ea14144ec827",
+        "description": "[TEST] Task with time components",
+        "currentDates": {
+          "startDate": "2024-12-15T00:00:00.000Z"
+        },
+        "validationResults": {
+          "dateFormatValid": true,
+          "rangeValid": true,
+          "timezoneConsistent": true,
+          "userExpectationMet": true
+        },
+        "issues": []
+      },
+      {
+        "taskId": "bd7fca12-309e-4423-be4d-7824711d98c3",
+        "description": "[TEST] Task created in different timezone context",
+        "currentDates": {
+          "startDate": "2024-12-15T00:00:00.000Z"
+        },
+        "validationResults": {
+          "dateFormatValid": true,
+          "rangeValid": true,
+          "timezoneConsistent": true,
+          "userExpectationMet": true
+        },
+        "issues": []
+      },
+      {
+        "taskId": "1099c21e-0850-4dc7-b589-b5ea6d50159d",
+        "description": "[TEST] Historical task (old date)",
+        "currentDates": {
+          "startDate": "2023-06-15T00:00:00.000Z"
+        },
+        "validationResults": {
+          "dateFormatValid": true,
+          "rangeValid": true,
+          "timezoneConsistent": true,
+          "userExpectationMet": true
+        },
+        "issues": []
+      },
+      {
+        "taskId": "3298d853-b43c-4750-b8f8-5c68942097bd",
+        "description": "[TEST] Future task",
+        "currentDates": {
+          "startDate": "2026-01-29T00:00:00.000Z"
+        },
+        "validationResults": {
+          "dateFormatValid": true,
+          "rangeValid": true,
+          "timezoneConsistent": true,
+          "userExpectationMet": true
+        },
+        "issues": []
+      },
+      {
+        "taskId": "916a9bda-cd54-45bc-a89d-8524ba5a7d22",
+        "description": "Complete project documentation",
+        "currentDates": {
+          "startDate": "2025-12-10T00:00:00.000Z",
+          "endDate": "2025-12-12T00:00:00.000Z"
+        },
+        "validationResults": {
+          "dateFormatValid": true,
+          "rangeValid": true,
+          "timezoneConsistent": true,
+          "userExpectationMet": true
+        },
+        "issues": []
+      },
+      {
+        "taskId": "006038af-4251-4cef-8a48-64f2d9ea9375",
+        "description": "Review code changes",
+        "currentDates": {
+          "startDate": "2025-12-04T00:00:00.000Z",
+          "endDate": "2025-12-16T00:00:00.000Z"
+        },
+        "validationResults": {
+          "dateFormatValid": true,
+          "rangeValid": true,
+          "timezoneConsistent": true,
+          "userExpectationMet": true
+        },
+        "issues": []
+      },
+      {
+        "taskId": "1fac068a-54f2-478b-9578-df7fc5e20d72",
+        "description": "Update user interface",
+        "currentDates": {
+          "startDate": "2025-12-19T00:00:00.000Z",
+          "endDate": "2025-12-26T00:00:00.000Z"
+        },
+        "validationResults": {
+          "dateFormatValid": true,
+          "rangeValid": true,
+          "timezoneConsistent": true,
+          "userExpectationMet": true
+        },
+        "issues": []
+      },
+      {
+        "taskId": "70816204-1562-4b45-bead-c24691e53c58",
+        "description": "Fix timezone handling bug",
+        "currentDates": {
+          "startDate": "2025-12-20T00:00:00.000Z",
+          "endDate": "2025-12-24T00:00:00.000Z"
+        },
+        "validationResults": {
+          "dateFormatValid": true,
+          "rangeValid": true,
+          "timezoneConsistent": true,
+          "userExpectationMet": true
+        },
+        "issues": []
+      },
+      {
+        "taskId": "4bb73a5a-f78a-4b76-b3f7-29bae5fd0bbd",
+        "description": "Implement new feature",
+        "currentDates": {
+          "startDate": "2025-12-02T00:00:00.000Z"
+        },
+        "validationResults": {
+          "dateFormatValid": true,
+          "rangeValid": true,
+          "timezoneConsistent": true,
+          "userExpectationMet": true
+        },
+        "issues": []
+      },
+      {
+        "taskId": "c2bc57cb-e1ae-4f63-b562-f3becbd21bee",
+        "description": "Write unit tests",
+        "currentDates": {
+          "startDate": "2025-12-21T00:00:00.000Z",
+          "endDate": "2025-12-30T00:00:00.000Z"
+        },
+        "validationResults": {
+          "dateFormatValid": true,
+          "rangeValid": true,
+          "timezoneConsistent": true,
+          "userExpectationMet": true
+        },
+        "issues": []
+      },
+      {
+        "taskId": "f7b88f36-42a0-4e65-b8ee-14f1d707a920",
+        "description": "Deploy to production",
+        "currentDates": {
+          "startDate": "2025-12-05T00:00:00.000Z",
+          "endDate": "2025-12-19T00:00:00.000Z"
+        },
+        "validationResults": {
+          "dateFormatValid": true,
+          "rangeValid": true,
+          "timezoneConsistent": true,
+          "userExpectationMet": true
+        },
+        "issues": []
+      },
+      {
+        "taskId": "e92d85b6-39e5-4bed-9b47-805ffcd39fa0",
+        "description": "Update dependencies",
+        "currentDates": {
+          "startDate": "2025-12-13T00:00:00.000Z"
+        },
+        "validationResults": {
+          "dateFormatValid": true,
+          "rangeValid": true,
+          "timezoneConsistent": true,
+          "userExpectationMet": true
+        },
+        "issues": []
+      },
+      {
+        "taskId": "122a545f-e565-4d63-b81f-c3c519072d4d",
+        "description": "[TEST] Task with reversed dates",
+        "currentDates": {
+          "startDate": "2024-12-15T00:00:00.000Z",
+          "endDate": "2024-12-20T00:00:00.000Z"
+        },
+        "validationResults": {
+          "dateFormatValid": true,
+          "rangeValid": true,
+          "timezoneConsistent": true,
+          "userExpectationMet": true
+        },
+        "issues": []
+      }
+    ],
+    "timezoneTests": [],
+    "performanceMetrics": {
+      "validationDurationMs": 42,
+      "tasksPerSecond": 524,
+      "memoryUsageMB": 15
+    }
+  }
+}

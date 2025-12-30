@@ -1,0 +1,222 @@
+[
+  {
+    "id": "132da973-8608-4bcd-be75-c898fd8d4dd3",
+    "description": "[TEST] Normal task with valid dates",
+    "startDate": "2024-12-15T00:00:00.000Z",
+    "endDate": "2024-12-20T00:00:00.000Z",
+    "progress": 6,
+    "status": "IN_PROGRESS",
+    "createdAt": "2025-12-30T19:38:09.862Z",
+    "updatedAt": "2025-12-30T19:38:09.862Z"
+  },
+  {
+    "id": "53f32a94-c3b6-4086-b4e5-01f6e5693c9f",
+    "description": "[TEST] Task with only start date",
+    "startDate": "2024-12-10T00:00:00.000Z",
+    "endDate": null,
+    "progress": 71,
+    "status": "IN_PROGRESS",
+    "createdAt": "2025-12-30T19:38:09.865Z",
+    "updatedAt": "2025-12-30T19:38:09.865Z"
+  },
+  {
+    "id": "31a56fc3-7368-4fd6-ac55-dcfbb5753543",
+    "description": "[TEST] Task with timezone shift issue (EST)",
+    "startDate": "2024-12-14T00:00:00.000Z",
+    "endDate": null,
+    "progress": 99,
+    "status": "COMPLETED",
+    "createdAt": "2025-12-30T19:38:09.866Z",
+    "updatedAt": "2025-12-30T19:38:09.866Z"
+  },
+  {
+    "id": "a1d6f9b5-9458-47e7-a71d-ab0134bef8a0",
+    "description": "[TEST] Task with timezone shift issue (PST)",
+    "startDate": "2024-12-14T00:00:00.000Z",
+    "endDate": null,
+    "progress": 49,
+    "status": "NOT_STARTED",
+    "createdAt": "2025-12-30T19:38:09.867Z",
+    "updatedAt": "2025-12-30T19:38:09.867Z"
+  },
+  {
+    "id": "9faff288-a762-4db2-b7bb-a33f0b844731",
+    "description": "[TEST] Leap year date (Feb 29)",
+    "startDate": "2024-02-29T00:00:00.000Z",
+    "endDate": null,
+    "progress": 98,
+    "status": "IN_PROGRESS",
+    "createdAt": "2025-12-30T19:38:09.870Z",
+    "updatedAt": "2025-12-30T19:38:09.870Z"
+  },
+  {
+    "id": "c2605363-ebd5-4758-8b76-035d51b01304",
+    "description": "[TEST] DST transition date (Spring)",
+    "startDate": "2024-03-10T00:00:00.000Z",
+    "endDate": null,
+    "progress": 78,
+    "status": "NOT_STARTED",
+    "createdAt": "2025-12-30T19:38:09.872Z",
+    "updatedAt": "2025-12-30T19:38:09.872Z"
+  },
+  {
+    "id": "ac044f0c-b460-491a-998d-9d1458c678ab",
+    "description": "[TEST] DST transition date (Fall)",
+    "startDate": "2024-11-03T00:00:00.000Z",
+    "endDate": null,
+    "progress": 85,
+    "status": "IN_PROGRESS",
+    "createdAt": "2025-12-30T19:38:09.876Z",
+    "updatedAt": "2025-12-30T19:38:09.876Z"
+  },
+  {
+    "id": "7a6f8335-9838-46d7-99b0-b3f14c5be990",
+    "description": "[TEST] Year boundary (New Year)",
+    "startDate": "2024-01-01T00:00:00.000Z",
+    "endDate": null,
+    "progress": 75,
+    "status": "NOT_STARTED",
+    "createdAt": "2025-12-30T19:38:09.878Z",
+    "updatedAt": "2025-12-30T19:38:09.878Z"
+  },
+  {
+    "id": "a6ed49c2-d932-4d82-b181-26e9d627f3d5",
+    "description": "[TEST] Year boundary (New Year Eve)",
+    "startDate": "2024-12-31T00:00:00.000Z",
+    "endDate": null,
+    "progress": 80,
+    "status": "IN_PROGRESS",
+    "createdAt": "2025-12-30T19:38:09.878Z",
+    "updatedAt": "2025-12-30T19:38:09.878Z"
+  },
+  {
+    "id": "122a545f-e565-4d63-b81f-c3c519072d4d",
+    "description": "[TEST] Task with reversed dates",
+    "startDate": "2024-12-20T00:00:00.000Z",
+    "endDate": "2024-12-15T00:00:00.000Z",
+    "progress": 58,
+    "status": "NOT_STARTED",
+    "createdAt": "2025-12-30T19:38:09.879Z",
+    "updatedAt": "2025-12-30T19:38:09.879Z"
+  },
+  {
+    "id": "12aa41e1-6aa7-4bba-800e-ea14144ec827",
+    "description": "[TEST] Task with time components",
+    "startDate": "2024-12-15T00:00:00.000Z",
+    "endDate": null,
+    "progress": 85,
+    "status": "IN_PROGRESS",
+    "createdAt": "2025-12-30T19:38:09.880Z",
+    "updatedAt": "2025-12-30T19:38:09.880Z"
+  },
+  {
+    "id": "bd7fca12-309e-4423-be4d-7824711d98c3",
+    "description": "[TEST] Task created in different timezone context",
+    "startDate": "2024-12-15T00:00:00.000Z",
+    "endDate": null,
+    "progress": 100,
+    "status": "COMPLETED",
+    "createdAt": "2025-12-30T19:38:09.882Z",
+    "updatedAt": "2025-12-30T19:38:09.882Z"
+  },
+  {
+    "id": "1099c21e-0850-4dc7-b589-b5ea6d50159d",
+    "description": "[TEST] Historical task (old date)",
+    "startDate": "2023-06-15T00:00:00.000Z",
+    "endDate": null,
+    "progress": 24,
+    "status": "COMPLETED",
+    "createdAt": "2025-12-30T19:38:09.883Z",
+    "updatedAt": "2025-12-30T19:38:09.883Z"
+  },
+  {
+    "id": "3298d853-b43c-4750-b8f8-5c68942097bd",
+    "description": "[TEST] Future task",
+    "startDate": "2026-01-29T00:00:00.000Z",
+    "endDate": null,
+    "progress": 45,
+    "status": "NOT_STARTED",
+    "createdAt": "2025-12-30T19:38:09.884Z",
+    "updatedAt": "2025-12-30T19:38:09.884Z"
+  },
+  {
+    "id": "916a9bda-cd54-45bc-a89d-8524ba5a7d22",
+    "description": "Complete project documentation",
+    "startDate": "2025-12-10T00:00:00.000Z",
+    "endDate": "2025-12-12T00:00:00.000Z",
+    "progress": 52,
+    "status": "NOT_STARTED",
+    "createdAt": "2025-12-30T19:38:09.886Z",
+    "updatedAt": "2025-12-30T19:38:09.886Z"
+  },
+  {
+    "id": "006038af-4251-4cef-8a48-64f2d9ea9375",
+    "description": "Review code changes",
+    "startDate": "2025-12-04T00:00:00.000Z",
+    "endDate": "2025-12-16T00:00:00.000Z",
+    "progress": 64,
+    "status": "NOT_STARTED",
+    "createdAt": "2025-12-30T19:38:09.888Z",
+    "updatedAt": "2025-12-30T19:38:09.888Z"
+  },
+  {
+    "id": "1fac068a-54f2-478b-9578-df7fc5e20d72",
+    "description": "Update user interface",
+    "startDate": "2025-12-19T00:00:00.000Z",
+    "endDate": "2025-12-26T00:00:00.000Z",
+    "progress": 6,
+    "status": "NOT_STARTED",
+    "createdAt": "2025-12-30T19:38:09.888Z",
+    "updatedAt": "2025-12-30T19:38:09.888Z"
+  },
+  {
+    "id": "70816204-1562-4b45-bead-c24691e53c58",
+    "description": "Fix timezone handling bug",
+    "startDate": "2025-12-20T00:00:00.000Z",
+    "endDate": "2025-12-24T00:00:00.000Z",
+    "progress": 38,
+    "status": "IN_PROGRESS",
+    "createdAt": "2025-12-30T19:38:09.890Z",
+    "updatedAt": "2025-12-30T19:38:09.890Z"
+  },
+  {
+    "id": "4bb73a5a-f78a-4b76-b3f7-29bae5fd0bbd",
+    "description": "Implement new feature",
+    "startDate": "2025-12-02T00:00:00.000Z",
+    "endDate": null,
+    "progress": 90,
+    "status": "NOT_STARTED",
+    "createdAt": "2025-12-30T19:38:09.891Z",
+    "updatedAt": "2025-12-30T19:38:09.891Z"
+  },
+  {
+    "id": "c2bc57cb-e1ae-4f63-b562-f3becbd21bee",
+    "description": "Write unit tests",
+    "startDate": "2025-12-21T00:00:00.000Z",
+    "endDate": "2025-12-30T00:00:00.000Z",
+    "progress": 20,
+    "status": "NOT_STARTED",
+    "createdAt": "2025-12-30T19:38:09.892Z",
+    "updatedAt": "2025-12-30T19:38:09.892Z"
+  },
+  {
+    "id": "f7b88f36-42a0-4e65-b8ee-14f1d707a920",
+    "description": "Deploy to production",
+    "startDate": "2025-12-05T00:00:00.000Z",
+    "endDate": "2025-12-19T00:00:00.000Z",
+    "progress": 99,
+    "status": "COMPLETED",
+    "createdAt": "2025-12-30T19:38:09.893Z",
+    "updatedAt": "2025-12-30T19:38:09.893Z"
+  },
+  {
+    "id": "e92d85b6-39e5-4bed-9b47-805ffcd39fa0",
+    "description": "Update dependencies",
+    "startDate": "2025-12-13T00:00:00.000Z",
+    "endDate": null,
+    "progress": 21,
+    "status": "NOT_STARTED",
+    "createdAt": "2025-12-30T19:38:09.895Z",
+    "updatedAt": "2025-12-30T19:38:09.895Z"
+  }
+]

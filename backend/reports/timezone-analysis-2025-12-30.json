@@ -1,0 +1,12 @@
+{
+  "totalTasks": 0,
+  "tasksWithDates": 0,
+  "potentialIssues": {
+    "invalidDates": 0,
+    "suspiciousDateRanges": 0,
+    "weekendOnlyTasks": 0,
+    "futureDatesCount": 0
+  },
+  "dateDistribution": {},
+  "recommendations": []
+}

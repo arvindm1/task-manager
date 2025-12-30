@@ -1,0 +1,30 @@
+{
+  "totalTasks": 0,
+  "validationsPassed": 0,
+  "validationsFailed": 0,
+  "criticalIssues": 0,
+  "warnings": 0,
+  "details": {
+    "dateValidation": {
+      "passed": 0,
+      "failed": 0,
+      "issues": []
+    },
+    "rangeValidation": {
+      "passed": 0,
+      "failed": 0,
+      "issues": []
+    },
+    "consistencyValidation": {
+      "passed": 0,
+      "failed": 0,
+      "issues": []
+    },
+    "timezoneValidation": {
+      "passed": 0,
+      "failed": 0,
+      "issues": []
+    }
+  },
+  "issues": []
+}
